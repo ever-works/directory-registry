@@ -1225,6 +1225,160 @@
 				"generative ai startups",
 				"ai company directory"
 			]
+		},
+		{
+			"id": "dev-tools",
+			"url": "https://dev-tools.ever.works",
+			"name": "Awesome Developer Tools",
+			"topics": [
+				"developer tools",
+				"dev tools",
+				"new developer tools",
+				"devtools"
+			]
+		},
+		{
+			"id": "ai-agents",
+			"url": "https://ai-agents.ever.works",
+			"name": "Awesome AI Agents",
+			"topics": [
+				"ai agents",
+				"autonomous ai agents",
+				"ai agent directory",
+				"ai coding agents"
+			]
+		},
+		{
+			"id": "llms",
+			"url": "https://llms.ever.works",
+			"name": "Awesome LLMs",
+			"topics": [
+				"llm models",
+				"large language models",
+				"list of llms",
+				"open weight models"
+			]
+		},
+		{
+			"id": "seo-tools",
+			"url": "https://seo-tools.ever.works",
+			"name": "Awesome SEO Tools",
+			"topics": [
+				"seo tools",
+				"seo software",
+				"rank tracker",
+				"keyword research tool",
+				"site audit tool"
+			]
+		},
+		{
+			"id": "low-code",
+			"url": "https://low-code.ever.works",
+			"name": "Awesome Low-Code",
+			"topics": [
+				"low-code platforms",
+				"no-code tools",
+				"no-code app builder",
+				"low-code development platform"
+			]
+		},
+		{
+			"id": "saas",
+			"url": "https://saas.ever.works",
+			"name": "Awesome SaaS",
+			"topics": [
+				"saas software",
+				"saas tools",
+				"business software directory",
+				"saas directory"
+			]
+		},
+		{
+			"id": "oss-alternatives",
+			"url": "https://oss-alternatives.ever.works",
+			"name": "Awesome Open Source Alternatives",
+			"topics": [
+				"open source alternatives",
+				"open source alternative to",
+				"free alternatives to paid software"
+			]
+		},
+		{
+			"id": "self-hosted",
+			"url": "https://self-hosted.ever.works",
+			"name": "Awesome Self-Hosted",
+			"topics": [
+				"self-hosted software",
+				"self-hosted apps",
+				"self-hosted alternatives",
+				"open source server software"
+			]
+		},
+		{
+			"id": "startup-tools",
+			"url": "https://startup-tools.ever.works",
+			"name": "Awesome Startup Tools",
+			"topics": [
+				"startup tools",
+				"tools for startups",
+				"startup resources",
+				"where to launch a startup"
+			]
+		},
+		{
+			"id": "starters",
+			"url": "https://starters.ever.works",
+			"name": "Awesome Starters",
+			"topics": [
+				"nextjs starter",
+				"saas boilerplate",
+				"nextjs boilerplate",
+				"starter kit"
+			]
+		},
+		{
+			"id": "vc",
+			"url": "https://vc.ever.works",
+			"name": "Awesome Venture Capital",
+			"topics": [
+				"venture capital firms",
+				"vc list",
+				"seed funds",
+				"startup accelerators"
+			]
+		},
+		{
+			"id": "indie-makers",
+			"url": "https://indie-makers.ever.works",
+			"name": "Awesome Indie Makers",
+			"topics": [
+				"indie makers",
+				"indie hackers products",
+				"bootstrapped saas",
+				"solo founder products"
+			]
+		},
+		{
+			"id": "mvp-agencies",
+			"url": "https://mvp-agencies.ever.works",
+			"name": "Awesome MVP Agencies",
+			"topics": [
+				"mvp development agency",
+				"mvp development company",
+				"no-code mvp agency",
+				"startup development studio"
+			]
+		},
+		{
+			"id": "saas-deals",
+			"url": "https://saas-deals.ever.works",
+			"name": "Awesome SaaS Deals",
+			"topics": [
+				"saas deals",
+				"startup credits",
+				"startup programs",
+				"software discounts for startups"
+			]
 		}
 	]
 }

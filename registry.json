@@ -1214,6 +1214,17 @@
 				"vector search",
 				"embedding databases"
 			]
+		},
+		{
+			"id": "aistartups",
+			"url": "https://aistartups.ever.works",
+			"name": "Awesome AI Startups",
+			"topics": [
+				"ai startups",
+				"ai companies",
+				"generative ai startups",
+				"ai company directory"
+			]
 		}
 	]
 }

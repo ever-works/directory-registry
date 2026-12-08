@@ -1379,6 +1379,17 @@
 				"startup programs",
 				"software discounts for startups"
 			]
+		},
+		{
+			"id": "ai-tools",
+			"url": "https://ai-tools.ever.works",
+			"name": "Awesome AI Tools",
+			"topics": [
+				"ai tools",
+				"ai apps",
+				"generative ai",
+				"ai tools directory"
+			]
 		}
 	]
 }
